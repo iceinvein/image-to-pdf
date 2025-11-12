@@ -14,7 +14,13 @@
     },
     "ios": {
       "supportsTablet": true,
-      "bundleIdentifier": "com.iceinvein.imagetopdf"
+      "bundleIdentifier": "com.iceinvein.imagetopdf",
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "This app needs access to your photo library to convert images to PDF.",
+        "NSPhotoLibraryAddOnlyUsageDescription": "This app needs permission to save PDFs to your photo library.",
+        "UIRequiresFullScreen": false,
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -33,6 +39,12 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "extra": {
+      "eas": {
+        "projectId": "85a376bf-9f4b-4da0-b22d-839c444a7278"
+      }
+    },
+    "owner": "iceinvein"
   }
 }
